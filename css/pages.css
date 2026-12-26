@@ -72,3 +72,133 @@ dialog.lb::backdrop{background:rgba(10,47,56,.94)}
 .way{background:#fff;padding:1.75rem;border-top:4px solid var(--ocre)}.way .icon{width:2rem;height:2rem;color:var(--teal);margin-bottom:.8rem}.way h3{font-size:1.25rem;margin-bottom:.4rem}
 .legal-page h2{font-size:1.6rem;margin:2.5rem 0 .8rem}.legal-page ul{padding-left:1.2rem}
 .todo{background:#fff3cf;padding:.05rem .35rem}
+
+
+
+
+/* ==========================================
+   ACTIVITÉS – AFRICA'S LIGHT
+========================================== */
+
+.activity-media {
+  margin-top: 5rem;
+}
+
+.section-intro {
+  max-width: 680px;
+  margin-bottom: 2.5rem;
+}
+
+.section-intro h2 {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  margin: .8rem 0 1rem;
+}
+
+.section-intro p {
+  color: #3d4d51;
+  line-height: 1.8;
+}
+
+.activity-media .gallery {
+  margin-top: 2rem;
+}
+
+.activity-media .gallery figure {
+  min-width: 0;
+}
+
+.activity-media .gallery .frame {
+  display: block;
+  overflow: hidden;
+}
+
+.activity-media .gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform .5s var(--ease);
+}
+
+.activity-media .gallery figure:hover img {
+  transform: scale(1.05);
+}
+
+.activity-media .gallery figcaption {
+  font-weight: 700;
+  margin-top: .8rem;
+}
+
+.media-link {
+  margin-top: 2rem;
+}
+
+.activity-media .videos article {
+  background: #fff;
+  padding: 1rem;
+  border-top: 4px solid var(--ocre);
+}
+
+.activity-media .videos video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  object-fit: contain;
+}
+
+.activity-media .videos h3 {
+  margin-top: 1rem;
+}
+
+.activity-media .videos p {
+  margin-top: .5rem;
+  color: #3d4d51;
+}
+
+/* APPEL À LA SOLIDARITÉ */
+
+.activity-cta {
+  margin-top: 5rem;
+  padding: 3.5rem 2rem;
+  background: var(--nuit);
+  color: var(--ivoire);
+  text-align: center;
+}
+
+.activity-cta h2 {
+  max-width: 750px;
+  margin: 1rem auto;
+  color: var(--ivoire);
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+}
+
+.activity-cta p {
+  max-width: 650px;
+  margin: 0 auto 2rem;
+  line-height: 1.8;
+}
+
+.activity-cta .eyebrow {
+  color: var(--ocre);
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .activity-cta {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .activity-media .gallery,
+  .activity-media .videos {
+    grid-template-columns: 1fr;
+  }
+}
